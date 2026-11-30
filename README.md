@@ -35,6 +35,12 @@ Repository Structure
 Google Colab
 
 "Open Project Notebook" (https://colab.research.google.com/drive/1MrjtYPPsWkSiZQ5chHJ48KJghKhwhH7p)
+Project Demonstration Video
+
+The following video demonstrates our project, including the problem statement, dataset, methodology, implementation, results, and key findings.
+
+Video Link: https://canva.link/nxggz8kvi10p2q5
+
 
 Team
 
