@@ -39,9 +39,7 @@ Project Demonstration Video
 
 The following video demonstrates our project, including the problem statement, dataset, methodology, implementation, results, and key findings.
 
-Video Link: https://canva.link/nxggz8kvi10p2q5
 
-VIDEO LINK: https://drive.google.com/file/d/1GmwAo5bU17JDHPUbv-ZwbRoyjnRDMVqZ/view?usp=sharing
 Team
 
 Pixel Predictors
@@ -49,3 +47,6 @@ Pixel Predictors
 Project Status
 
 Academic group project – implementation and documentation in progress.
+Video Link: https://canva.link/nxggz8kvi10p2q5
+
+VIDEO LINK: https:https://drive.google.com/file/d/1GmwAo5bU17JDHPUbv-ZwbRoyjnRDMVqZ/view?usp=drive_link
