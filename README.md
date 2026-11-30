@@ -41,7 +41,7 @@ The following video demonstrates our project, including the problem statement, d
 
 Video Link: https://canva.link/nxggz8kvi10p2q5
 
-
+VIDEO LINK: https://drive.google.com/file/d/1GmwAo5bU17JDHPUbv-ZwbRoyjnRDMVqZ/view?usp=sharing
 Team
 
 Pixel Predictors
